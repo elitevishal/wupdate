@@ -1,9 +1,9 @@
 {
   "version": 5,
   "force": false,
+  "cancelable": true,
   "title": "New Update Available",
   "message": "Elite WhatsApp v2.26.41 is here!\n\n• New features\n• Bug fixes\n• Better performance",
   "button": "Update Now",
-  "url": "https://elitewhatsapp.pages.dev/",
-  "cancelable": true
+  "url": "https://elitewhatsapp.pages.dev/"
 }
