@@ -7,5 +7,5 @@
   "url": "https://elitewhatsapp.pages.dev/",
   "image": "https://elitewhatsapp.pages.dev/banner.png",
   "min_supported": 1,
-  "cancelable": false
+  "cancelable": true
 }
