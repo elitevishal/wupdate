@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "force": false,
+  "version": 5,
+  "force": true,
   "cancelable": true,
   "title": "New Update Available",
   "message": "Elite WhatsApp v2.26.41 is here!\n\n• New features\n• Bug fixes\n• Better performance",
